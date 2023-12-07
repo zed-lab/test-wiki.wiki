@@ -165,15 +165,33 @@ Reference-style:
 
 ## Code blocks
 
-Inline `code` has `back-ticks around` it.
+I strongly recommend against using any `<blink>` tags.
 
+I wish SmartyPants used named entities like `&mdash;`
+instead of decimal-encoded entities like `&#8212;`
+
+  javascript:
 ```javascript
-var s = "JavaScript syntax highlighting";
+var s = "javascript";
 alert(s);
 ```
- 
+
+  typescript:
+```typescript
+interface User {
+  name: string;
+  id: number;
+}
+
+const user: User = {
+  name: "Hayes",
+  id: 0,
+};
+```
+
+  python:
 ```python
-s = "Python syntax highlighting"
+s = "end"
 print s
 ```
 
