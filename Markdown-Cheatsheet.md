@@ -1,5 +1,8 @@
-This is intended as a quick reference and showcase.  ## ### 
-For more complete info, see [John Gruber's original spec](http://daringfireball.net/projects/markdown/) and the [GitHub Flavored Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github) info page.
+*This is intended as a quick reference and showcase.  
+For more complete info, see:*  
+
+  - [John Gruber's original spec](http://daringfireball.net/projects/markdown/)  
+  - [GitHub Flavored Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
 
 ## Headings
 ```
@@ -23,29 +26,36 @@ Alt-H2
 ## Emphasis
 ```
 Emphasis, aka italics, with *asterisks* or _underscores_.
-
+```
+```
 Strong emphasis, aka bold, with **asterisks** or __underscores__.
-
+```
+```
 Combined emphasis with **asterisks and _underscores_**.
-
+```
+```
 Strike through uses two tildes. ~~Scratch this.~~
 ```
+```
 Emphasis, aka italics, with *asterisks* or _underscores_.
-
+```
+```
 Strong emphasis, aka bold, with **asterisks** or __underscores__.
-
+```
+```
 Combined emphasis with **asterisks and _underscores_**.
-
+```
+```
 Strike through uses two tildes. ~~Scratch this.~~
-
+```
 
 ## Lists
 ```
 1. First ordered list item
 2. Another item
-  * Unordered sub-list. 
+    * Unordered sub-list. 
 1. Actual numbers don't matter, just that it's a number
-  1. Ordered sub-list
+    1. Ordered sub-list
 4. And another item.
 
    You can have properly indented paragraphs within list items.  
@@ -62,9 +72,9 @@ Notice the blank line above, and the leading spaces (at least one, but we'll use
 
 1. First ordered list item
 2. Another item
-  * Unordered sub-list. 
+    * Unordered sub-list. 
 1. Actual numbers don't matter, just that it's a number
-  1. Ordered sub-list
+    1. Ordered sub-list
 4. And another item.
 
    You can have properly indented paragraphs within list items.  
@@ -166,10 +176,17 @@ alert(s);
 s = "Python syntax highlighting"
 print s
 ```
- 
-```
-No language indicated, so no syntax highlighting.
-```
+
+## Collapsed section
+
+To keep your content tidy, you can use the `<details>` tag to create an expandible collapsed section.
+
+<details>
+  <summary>Summary</summary>
+  <div>
+    Details
+  </div>
+</details>
 
 
 ## Footnotes
@@ -311,14 +328,6 @@ Underscores
 
 
 ## Line breaks
-```
-Here's a line for us to start with.
-
-This line is separated from the one above by two newlines, so it will be a *separate paragraph*.
-
-This line is also a separate paragraph, but...
-This line is only separated by a single newline, so it's a separate line in the *same paragraph*.
-```
 
 Here's a line for us to start with.
 
@@ -336,16 +345,10 @@ They can't be added directly but you can add an image with a link to the video l
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 ```
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
-" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
-
 Or, in pure Markdown, but losing the image sizing and border:
 ```
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
 ```
-
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
 
 ```
 ```
