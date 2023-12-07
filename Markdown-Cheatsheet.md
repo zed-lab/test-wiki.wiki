@@ -1,3 +1,5 @@
+This is intended as a quick reference and showcase.  ## ### 
+For more complete info, see [John Gruber's original spec](http://daringfireball.net/projects/markdown/) and the [GitHub Flavored Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github) info page.
 
 ## Headings
 
@@ -40,7 +42,8 @@ Strike through uses two tildes. ~~Scratch this.~~
   1. Ordered sub-list
 4. And another item.
 
-   You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces (at least one, but we'll use three here to also align the raw Markdown).
+   You can have properly indented paragraphs within list items.  
+Notice the blank line above, and the leading spaces (at least one, but we'll use three here to also align the raw Markdown).
 
    To have a line break without a paragraph, you will need to use two trailing spaces.  
    Note that this line is separate, but within the same paragraph.  
@@ -93,7 +96,7 @@ Reference-style:
 [logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
 ```
 
-## Code and Syntax highlighting
+## Code blocks
 
 ```
 Inline `code` has `back-ticks around` it.
